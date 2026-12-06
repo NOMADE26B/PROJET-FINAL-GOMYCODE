@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACADEMIE NOMADE — Préparation Baccalauréat en ligne</title>
+
+    <!-- Référencement sur les moteurs de recherche -->
+    <meta name="description" content="Académie Nomade : préparation complète au Baccalauréat en ligne pour candidats libres. Cours interactifs, exercices corrigés, planning adapté et suivi personnalisé.">
+    <meta name="keywords" content="Académie Nomade, Baccalauréat, candidat libre, cours en ligne, Terminale L, Terminale S1, Terminale S2, STEG, révision Bac">
+    <meta name="author" content="Nomade">
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+
+    <!-- Référencement sur les réseaux sociaux -->
+    <meta property="og:title" content="ACADEMIE NOMADE — Préparez votre Baccalauréat en ligne" />
+    <meta property="og:description" content="Cours complets, annales corrigées et accompagnement 100 % personnalisé pour les candidats libres au Bac." />
+    <meta property="og:image" content="./images/Hero image.jpeg" />
+    <meta property="og:url" content="https://academienomade.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Académie Nomade" />
+    <meta property="og:locale" content="fr_FR" />
+
+    <link rel="shortcut icon" href="favicon.ico" type="image/logo1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Barre de navigation -->
+    <header class="site-header">
+        <nav class="navbar" aria-label="Navigation principale">
+            <a class="logo" href="#accueil" aria-label="Accueil Académie Nomade">
+                <img src="./images/logo1.jpeg" alt="Logo Académie Nomade">
+            </a>
+
+            <button type="button" class="btn-neon menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+                ☰ Menu
+            </button>
+
+            <div class="menu" id="navMenu">
+                <a href="#accueil">Accueil</a>
+                <a href="#classes">Classes</a>
+                <a href="#exercices">Exercices</a>
+                <a href="#planning">Voir le planning</a>
+                <a href="#contact">Contact</a>
+                <a href="#inscription" class="btn-neon nav-cta">Inscription</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Message défilant -->
+    <div class="bandeau-defilant" role="region" aria-label="Annonce importante">
+        <p class="texte-defilant">🚀 DÉMARRAGE PROCHAIN DES COURS EN LIGNE ! Candidats libres au Bac : décrochez votre diplôme avec nos cours complets, annales corrigées et un suivi 100 % personnalisé. Inscrivez-vous dès maintenant ! 🎓</p>
+    </div>
+
+    <main>
+        <!-- Section Hero -->
+        <section id="accueil" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <span class="badge-aqua">100 % EN LIGNE • CANDIDATS LIBRES</span>
+                    <h1>JE PRÉPARE MON BACCALAURÉAT</h1>
+                    <p class="hero-lead">
+                        Préparez votre baccalauréat avec nos ressources, nos professeurs qualifiés et un encadrement structuré depuis la maison ou le bureau.
+                    </p>
+                    <ul class="hero-highlights">
+                        <li>✔ Cours en direct avec des enseignants expérimentés</li>
+                        <li>✔ Exercices corrigés et sujets d'annales ciblés</li>
+                        <li>✔ Suivi individuel jusqu'au jour de l'examen</li>
+                    </ul>
+                    <div class="hero-actions">
+                        <a href="#classes" class="btn-neon">Découvrir notre site</a>
+                        <a href="#inscription" class="btn-neon">S'inscrire maintenant</a>
+                    </div>
+                </div>
+
+                <div class="hero-media">
+                    <div class="hero-image-frame">
+                        <img src="images/Hero image.jpeg" alt="Étudiant préparant le baccalauréat en ligne">
+                        <div class="hero-floating-card">
+                            <strong>100 % en ligne et interactif</strong>
+                            <span>Classes interactives et suivi continu</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Les Classes -->
+        <section id="classes" class="section section-light">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">PROGRAMME OFFICIEL</span>
+                    <h2>Les Classes</h2>
+                    <p>Découvrez nos différentes classes et filières pour préparer votre baccalauréat en toute confiance : Terminales L2, L', S1, S2, STEG.</p>
+                </div>
+
+                <div class="cards-grid cards-grid-3">
+                    <article class="card">
+                        <div class="card-media">
+                            <img src="images/Terminale L.jpeg" alt="Classe Terminale L">
+                            <span class="card-badge"></span>
+                        </div>
+                        <div class="card-body">
+                            <h3>Terminale Littéraire</h3>
+                            <p>Maîtrisez la philosophie, les lettres, les langues vivantes et l'histoire-géographie avec des méthodologies d'examen éprouvées.</p>
+                            <a href="#inscription" class="btn-neon btn-card">Rejoindre la classe</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-media">
+                            <img src="images/Terminale S2.jpeg" alt="Classe Terminale S2">
+                            <span class="card-badge"></span>
+                        </div>
+                        <div class="card-body">
+                            <h3>Terminale Scientifique</h3>
+                            <p>Approfondissez les mathématiques, les sciences physiques, les SVT et la gestion grâce à des séances pratiques et intensives.</p>
+                            <a href="#inscription" class="btn-neon btn-card">Rejoindre la classe</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-media">
+                            <img src="images/Une vrais classe en ligne.jpeg" alt="Une vraie classe en ligne">
+                            <span class="card-badge"></span>
+                        </div>
+                        <div class="card-body">
+                            <h3>Une vraie classe en ligne</h3>
+                            <p>Vivez l'expérience d'une salle de classe dynamique : échangez en direct, posez vos questions et progressez au sein d'un groupe motivé.</p>
+                            <a href="#classes" class="btn-neon btn-card">Découvrir les classes</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Exercices & Accompagnement -->
+        <section id="exercices" class="section section-mint">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">ENTRAÎNEMENT CONTINU</span>
+                    <h2>Exercices &amp; Suivi Pédagogique</h2>
+                    <p>Accédez à une variété d'exercices et à un encadrement constant pour renforcer vos compétences chaque semaine.</p>
+                </div>
+
+                <div class="cards-grid cards-grid-4">
+                    <article class="card card-compact">
+                        <div class="card-media">
+                            <img src="images/prépaBAC.jpeg" alt="Préparation Baccalauréat">
+                        </div>
+                        <div class="card-body">
+                            <h3>Annales &amp; Sujets Types</h3>
+                            <p>Entraînez-vous sur des épreuves corrigées conformes aux exigences officielles du Bac.</p>
+                        </div>
+                    </article>
+
+                    <article class="card card-compact">
+                        <div class="card-media">
+                            <img src="images/Connecte toi juste le professeur est là.jpeg" alt="Connecte-toi juste, le professeur est là">
+                        </div>
+                        <div class="card-body">
+                            <h3>Professeur disponible</h3>
+                            <p>Connectez-vous simplement : votre professeur vous guide pas à pas sur chaque notion difficile.</p>
+                        </div>
+                    </article>
+
+                    <article class="card card-compact">
+                        <div class="card-media">
+                            <img src="images/exercices depuis la maison.jpeg" alt="Exercices depuis la maison">
+                        </div>
+                        <div class="card-body">
+                            <h3>Exercices à la maison</h3>
+                            <p>Des séries d'exercices progressives à réaliser à votre rythme depuis votre domicile.</p>
+                        </div>
+                    </article>
+
+                    <article class="card card-compact">
+                        <div class="card-media">
+                            <img src="images/Vous êtes suivi.jpeg" alt="Vous êtes suivi individuellement">
+                        </div>
+                        <div class="card-body">
+                            <h3>Suivi personnalisé</h3>
+                            <p>Bénéficiez de bilans réguliers et de corrections détaillées pour mesurer vos progrès.</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="section-cta">
+                    <a href="#inscription" class="btn-neon">Voir les exercices &amp; accéder aux cours</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Voir le planning -->
+        <section id="planning" class="section section-light">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">ORGANISATION HEBDOMADAIRE</span>
+                    <h2>Voir le planning</h2>
+                    <p>Consultez notre planning conçu pour les candidats libres et organisez efficacement votre préparation.</p>
+                </div>
+
+                <div class="planning-controls" role="tablist" aria-label="Filtrer le planning par filière">
+                    <button type="button" class="btn-neon planning-tab active" data-filiere="all">Tout le planning</button>
+                    <button type="button" class="btn-neon planning-tab" data-filiere="L">Série L (L1 / L2)</button>
+                    <button type="button" class="btn-neon planning-tab" data-filiere="S">Série S (S1 / S2)</button>
+                    <button type="button" class="btn-neon planning-tab" data-filiere="G">Série STEG</button>
+                </div>
+
+                <div class="planning-grid" id="planningGrid">
+                    <div class="planning-card" data-filiere="S">
+                        <div class="planning-day">Lundi &amp; Mercredi</div>
+                        <h3>Mathématiques &amp; Sciences Physiques</h3>
+                        <p class="planning-time">🕒 18h30 – 20h30 (Live interactif)</p>
+                        <p>Cours structurés, démonstrations et résolution d'exercices types Bac.</p>
+                    </div>
+
+                    <div class="planning-card" data-filiere="L">
+                        <div class="planning-day">Mardi &amp; Jeudi</div>
+                        <h3>Philosophie, Français &amp; Langues</h3>
+                        <p class="planning-time">🕒 18h30 – 20h30 (Live interactif)</p>
+                        <p>Méthodologie de la dissertation, commentaire composé et expression écrite.</p>
+                    </div>
+
+                    <div class="planning-card" data-filiere="S">
+                        <div class="planning-day">Vendredi</div>
+                        <h3>SVT &amp; Travaux Dirigés</h3>
+                        <p class="planning-time">🕒 17h30 – 19h30 (Séance TD)</p>
+                        <p>Analyse de documents scientifiques et entraînement intensif sur annales.</p>
+                    </div>
+
+                    <div class="planning-card" data-filiere="G">
+                        <div class="planning-day">Mardi &amp; Vendredi</div>
+                        <h3>Comptabilité, Économie &amp; Gestion</h3>
+                        <p class="planning-time">🕒 19h00 – 21h00 (Série STEG)</p>
+                        <p>Cas pratiques, techniques quantitatives et préparation aux épreuves de gestion.</p>
+                    </div>
+
+                    <div class="planning-card" data-filiere="L">
+                        <div class="planning-day">Samedi Matin</div>
+                        <h3>Histoire-Géographie &amp; Coaching</h3>
+                        <p class="planning-time">🕒 09h30 – 12h00 (Révision globale)</p>
+                        <p>Synthèse des chapitres, cartographie et suivi méthodologique personnalisé.</p>
+                    </div>
+
+                    <div class="planning-card" data-filiere="all">
+                        <div class="planning-day">Samedi Après-midi</div>
+                        <h3>Devoir Surveillé / Examen Blanc</h3>
+                        <p class="planning-time">🕒 15h00 – 18h00 (Toutes séries)</p>
+                        <p>Mise en condition réelle d'examen avec correction personnalisée par le professeur.</p>
+                    </div>
+                </div>
+
+                <div class="section-cta">
+                    <a href="#inscription" class="btn-neon">Réserver ma place au planning</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Contact -->
+        <section id="contact" class="section section-dark">
+            <div class="container">
+                <div class="section-header section-header-light">
+                    <span class="section-tag">ASSISTANCE &amp; ORIENTATION</span>
+                    <h2>Contact</h2>
+                    <p>Contactez-nous pour toute question, conseil d'orientation ou assistance à l'inscription.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <div class="contact-icon" aria-hidden="true">📞</div>
+                        <h3>Téléphone &amp; WhatsApp</h3>
+                        <p>Échangez directement avec un conseiller pédagogique du lundi au samedi de 8h à 20h.</p>
+                        <a href="tel:+221770000000" class="btn-neon btn-card">Appeler un conseiller</a>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon" aria-hidden="true">✉️</div>
+                        <h3>Assistance par E-mail</h3>
+                        <p>Envoyez vos questions sur les séries, les tarifs ou les modalités pour candidats libres.</p>
+                        <a href="mailto:contact@academienomade.com" class="btn-neon btn-card">Envoyer un e-mail</a>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon" aria-hidden="true">🎓</div>
+                        <h3>Accompagnement Immédiat</h3>
+                        <p>Prêt à démarrer ? Remplissez votre fiche d'inscription et recevez votre accès rapidement.</p>
+                        <a href="#inscription" class="btn-neon btn-card">Nous contacter / S'inscrire</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Formulaire d'inscription -->
+        <section id="inscription" class="section section-inscription">
+            <div class="container inscription-layout">
+                <div class="inscription-info">
+                    <span class="section-tag">REJOIGNEZ LA PROMOTION</span>
+                    <h2>Passez votre Baccalauréat avec méthode et sérénité</h2>
+                    <p>Que vous repreniez vos études ou soyez candidat libre pour la première fois, notre équipe vous accompagne jusqu'à la réussite.</p>
+
+                    <div class="info-feature">
+                        <img src="images/Encadrement hautement qualifié.jpeg" alt="Encadrement hautement qualifié">
+                        <div>
+                            <h3>Encadrement hautement qualifié</h3>
+                            <p>Des enseignants expérimentés et habitués aux exigences des jurys du Baccalauréat.</p>
+                        </div>
+                    </div>
+
+                    <div class="info-feature">
+                        <img src="images/Apprendre depuis la maison ou le bureau.jpeg" alt="Apprendre depuis la maison ou le bureau">
+                        <div>
+                            <h3>Apprenez où que vous soyez</h3>
+                            <p>Des cours accessibles sur ordinateur, tablette ou smartphone depuis la maison ou le bureau.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Conteneur du formulaire d'inscription -->
+                <div class="form-container">
+                    <!-- Entête en bleu aqua -->
+                    <div class="form-div">
+                        <h2>Préparation Baccalauréat</h2>
+                        <p>Inscription aux cours en ligne — Candidats Libres</p>
+                    </div>
+
+                    <!-- Corps du formulaire -->
+                    <form class="form-body" id="inscriptionForm" action="#" method="POST">
+                        <div class="input-group">
+                            <input type="text" id="nom" name="nom" placeholder=" " required>
+                            <label for="nom">Nom et Prénom(s)</label>
+                        </div>
+
+                        <div class="input-group">
+                            <input type="email" id="email" name="email" placeholder=" " required>
+                            <label for="email">Adresse e-mail</label>
+                        </div>
+
+                        <div class="input-group">
+                            <input type="tel" id="telephone" name="telephone" placeholder=" " required>
+                            <label for="telephone">Numéro de téléphone</label>
+                        </div>
+
+                        <div class="input-group">
+                            <input type="text" id="annee" name="annee" placeholder=" " required>
+                            <label for="annee">Votre dernière année à l'école</label>
+                        </div>
+
+                        <div class="input-group">
+                            <input type="text" id="residence" name="residence" placeholder=" " required>
+                            <label for="residence">Indiquez votre résidence (pays ou région)</label>
+                        </div>
+
+                        <div class="input-group">
+                            <select id="serie" name="serie" required aria-label="Choisissez la série du Baccalauréat">
+                                <option value="" disabled selected>Choisissez la série</option>
+                                <option value="L1">Série L1 (Lettres et Langues)</option>
+                                <option value="L2">Série L2 (Sciences Humaines)</option>
+                                <option value="S1">Série S1 (Sciences Exactes)</option>
+                                <option value="S2">Série S2 (Sciences Expérimentales)</option>
+                                <option value="G">Série STEG (Techniques Quantitatives / Gestion)</option>
+                                <option value="autre">Autre série</option>
+                            </select>
+                        </div>
+
+                        <div class="radio-group">
+                            <p class="group-title">Formule souhaitée :</p>
+                            <label class="radio-label">
+                                <input type="radio" name="formule" value="principale" checked>
+                                <span>Offre principale</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="formule" value="premium">
+                                <span>Offre prémium</span>
+                            </label>
+                        </div>
+
+                        <!-- Bouton Envoyer vert fluo avec effet néon -->
+                        <button type="submit" class="btn-neon">Soumettre ma demande</button>
+
+                        <div id="formFeedback" class="form-feedback" role="status" aria-live="polite" hidden></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pied de page -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a class="logo footer-logo" href="#accueil" aria-label="Retour en haut">
+                    <img src="./images/logo1.jpeg" alt="Logo Académie Nomade">
+                </a>
+                <p>Plateforme de préparation au Baccalauréat en ligne dédiée aux candidats libres : cours en direct, annales corrigées et accompagnement personnalisé.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Navigation</h3>
+                <ul>
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#classes">Les Classes</a></li>
+                    <li><a href="#exercices">Exercices</a></li>
+                    <li><a href="#planning">Planning</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h3>Séries préparées</h3>
+                <ul>
+                    <li>Série L1 et L2</li>
+                    <li>Série S1 et S2</li>
+                    <li>Série STEG</li>
+                    <li>Coaching Candidats Libres</li>
+                </ul>
+            </div>
+
+            <div class="footer-cta">
+                <h3>Prêt à réussir ?</h3>
+                <p>Rejoignez la prochaine session de préparation intensive.</p>
+                <a href="#inscription" class="btn-neon">Je m'inscris</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p> copyright; 2026 Académie Nomade — Tous droits réservés. Préparation au Baccalauréat en ligne.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
